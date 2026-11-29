@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.134",
+  "version": "2.0.0-beta.135",
   "channel": "beta",
   "date": "2026-11-29",
-  "notes": "## Sums in amount boxes; a customer payment changed in QuickBooks is taken here\r\n\r\n### Sums in amount boxes\r\n- Type a sum in any amount box, e.g. `120*156`, `1,250 + 3,400.50`, `(12000-500)/3` or `250x4` (x means times).\r\n- It is worked out when you press **Enter** (or **=**) or leave the box: `120*156` becomes **18,720.00**. Totals follow while you type.\r\n- Works in every amount box (requisitions, bills, direct payments, customer payments, sales receipts, lodgements, transfers, journal entries) and in quantity, cost and rate boxes.\r\n- A sum that can't be worked out (ending with +, or dividing by 0) is outlined in red for you to fix.\r\n\r\n### Fix: a customer payment changed in QuickBooks\r\n- A payment whose amount was changed in QuickBooks only showed *Check it in QuickBooks*. Now the payment here is updated to what QuickBooks has when it is read back (on opening its page, **Read from QuickBooks**, or the sync): the amount, date, customer, deposit account, payment method and A/R account. Each change is logged.\r\n- Not taken while a change made here is still to go to QuickBooks, or while the payment is in a lodgement here. The page says why.\r\n\r\nAlso includes 2.0.0-beta.133.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.134/SWITQBCompanion_WindowsApp_2.0.0-beta.134.zip",
-  "sha256": "26a37ac12fbc3dc5ffc6578ae5a1efc8e408e7d5ca10792f62ecaf1c34dbb843",
-  "size": 1818344,
-  "sig": "TqM-z4NKLk3ZzAmhtuip44f7x54SYvQivOGqopb1Iyfxp2CeoPUxVKYXHZnegdFGoElWXxti37GhYv3GKENsBw"
+  "notes": "## Treasurer's report: enter a bank account's beginning balance\r\n\r\n- **Enter beginning balance…** beside each bank account's *Beginning Balance*, for when QuickBooks is behind (transactions still to be entered). Type the balance (e.g. from the bank statement) and an optional note.\r\n- It applies to that month or date range and that bank account only. The ending balance is the figure entered plus the inflows less the outflows read from QuickBooks: on screen, in Excel and in the PDF.\r\n- The report marks it *entered* and shows who entered it, when, the note, and QuickBooks' own beginning and ending balances.\r\n- **Change…**, or **Use QuickBooks' figure** once QuickBooks has caught up. Kept in a finalised report as submitted. Accounts, Finance Manager and Admin; logged.\r\n- On a phone, the report's amounts are no longer cut off at the right.\r\n- Database schema 57.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.135/SWITQBCompanion_WindowsApp_2.0.0-beta.135.zip",
+  "sha256": "f65b96514ebc2364c107e64f026204412076e7016186bfd81b0a3eb532ce5b9d",
+  "size": 1820929,
+  "sig": "UIayHEaiZ335dT7XWv-10VtlFiy4QCe0LJpPGXFkv2Eh5J0CJuE2riBfFeU3N0AWh89LVxcCSOcWfenm_SBvBg"
 }
