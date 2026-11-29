@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.136",
+  "version": "2.0.0-beta.137",
   "channel": "beta",
   "date": "2026-11-29",
-  "notes": "## Treasurer's report: the Excel looks like the PDF\r\n\r\n- The Treasurer's report in Excel is now laid out like the PDF: the company's logo, name and address, the blue title band, a shaded band for each bank account, the club payables and the accounts receivable, indented lines, item amounts and totals in their own columns, and a ruled total line on the receivables.\r\n- No grid lines; set to print one page wide (Letter or A4, as the payment advices), with page numbers in the footer.\r\n- The totals and ending balances are still Excel formulas.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.136/SWITQBCompanion_WindowsApp_2.0.0-beta.136.zip",
-  "sha256": "849110c8c48ae0279d131603180f134a315106d16aff4656b15276e67206bb98",
-  "size": 1824941,
-  "sig": "KdG7DfERXKN37L0VGdV6UbGiczF6zCji39dRsamW63F3TZ-lmE2CnE1Y_M7lnVb15Je1gYAKZf241V5T72oyAw"
+  "notes": "## Report category on a direct payment's page; bill payments under the bill's category\r\n\r\n- **Report category on a direct payment's or requisition's page**, beside *Recorded in QuickBooks*. Accounts, the Finance Manager and Admin can change it at any time, also once paid and in QuickBooks. It is for the Treasurer's report only (not sent to QuickBooks); logged.\r\n- **Fix:** a bill payment or direct payment recorded here with no report category fell under the general *Payments* category, described by its voucher number. Its category now comes from what it paid: the bill's category (chosen on the report's review or on Enter bill), else the category whose default accounts include its lines' GL accounts.\r\n- A payment whose QuickBooks memo is only its PV/REQ number is now described by its category (e.g. *FootPrints Cafe re Meeting Room Rental*) and added together with that category's other lines.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.137/SWITQBCompanion_WindowsApp_2.0.0-beta.137.zip",
+  "sha256": "dc28fc0dccba0d4cf1ca13eaec0f690e7287f6fc8e84545469eae4c3504c3cdf",
+  "size": 1828058,
+  "sig": "wG9TyPw2Ss50f9-i56H5SVDpKiV02NdhpR7AW5nEKLl6zD1ouxDw2OqNDBmHmgiG9AH3pmRkJoZqw7401fJcAg"
 }
