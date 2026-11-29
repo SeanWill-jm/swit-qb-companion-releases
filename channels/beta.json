@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.137",
+  "version": "2.0.0-beta.138",
   "channel": "beta",
   "date": "2026-11-29",
-  "notes": "## Report category on a direct payment's page; bill payments under the bill's category\r\n\r\n- **Report category on a direct payment's or requisition's page**, beside *Recorded in QuickBooks*. Accounts, the Finance Manager and Admin can change it at any time, also once paid and in QuickBooks. It is for the Treasurer's report only (not sent to QuickBooks); logged.\r\n- **Fix:** a bill payment or direct payment recorded here with no report category fell under the general *Payments* category, described by its voucher number. Its category now comes from what it paid: the bill's category (chosen on the report's review or on Enter bill), else the category whose default accounts include its lines' GL accounts.\r\n- A payment whose QuickBooks memo is only its PV/REQ number is now described by its category (e.g. *FootPrints Cafe re Meeting Room Rental*) and added together with that category's other lines.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.137/SWITQBCompanion_WindowsApp_2.0.0-beta.137.zip",
-  "sha256": "dc28fc0dccba0d4cf1ca13eaec0f690e7287f6fc8e84545469eae4c3504c3cdf",
-  "size": 1828058,
-  "sig": "wG9TyPw2Ss50f9-i56H5SVDpKiV02NdhpR7AW5nEKLl6zD1ouxDw2OqNDBmHmgiG9AH3pmRkJoZqw7401fJcAg"
+  "notes": "## Treasurer's report: choose what it shows\r\n\r\n- A **Show** bar above the report (Accounts, Finance Manager, Admin):\r\n  - **Sections:** Bank accounts, Club payables, Accounts receivable.\r\n  - **Receivables:** All balances or **Only those owing** (above zero); **Current and older**, **Current only** or **Older only** (one column); **Active customers only** (customers made inactive in QuickBooks left out).\r\n- Remembered for the report; the screen, Excel, PDF, WhatsApp and e-mail follow it. Changing it does not read QuickBooks again. A finalised report keeps what it showed. Logged.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.138/SWITQBCompanion_WindowsApp_2.0.0-beta.138.zip",
+  "sha256": "df3c63e38d7737b59f7f54346374fb037d186a929693a7c3e04c4ac541286abf",
+  "size": 1830979,
+  "sig": "VtopYIgiRfeZmCSVaVtkgr7eO3h-yO9fgrRNIWrS65uxMe88079qyZdXsbz9FEjGupnAimrtG088uwuB0CPxDw"
 }
