@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.138",
+  "version": "2.0.0-beta.140",
   "channel": "beta",
   "date": "2026-11-29",
-  "notes": "## Treasurer's report: choose what it shows\r\n\r\n- A **Show** bar above the report (Accounts, Finance Manager, Admin):\r\n  - **Sections:** Bank accounts, Club payables, Accounts receivable.\r\n  - **Receivables:** All balances or **Only those owing** (above zero); **Current and older**, **Current only** or **Older only** (one column); **Active customers only** (customers made inactive in QuickBooks left out).\r\n- Remembered for the report; the screen, Excel, PDF, WhatsApp and e-mail follow it. Changing it does not read QuickBooks again. A finalised report keeps what it showed. Logged.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.138/SWITQBCompanion_WindowsApp_2.0.0-beta.138.zip",
-  "sha256": "df3c63e38d7737b59f7f54346374fb037d186a929693a7c3e04c4ac541286abf",
-  "size": 1830979,
-  "sig": "VtopYIgiRfeZmCSVaVtkgr7eO3h-yO9fgrRNIWrS65uxMe88079qyZdXsbz9FEjGupnAimrtG088uwuB0CPxDw"
+  "notes": "## Treasurer's report: each section on its own page\r\n\r\n- The PDF and Excel start each section on a new page: the bank accounts, the club payables, and the accounts receivable.\r\n- The PDF's later pages carry the club's name and the report's month at the top; the Excel has page breaks between the sections.\r\n- A section switched off on the Show bar is left out, with no blank page.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.140/SWITQBCompanion_WindowsApp_2.0.0-beta.140.zip",
+  "sha256": "5acefaa7bd9bcb2f100588006ae461549eac3869bdaf2a88a03b06fe0d5f30c6",
+  "size": 1832202,
+  "sig": "0RrRzqEdZJkZCtkCGvTolNjLcZqx7RbnZ_UprDlMO1PZnGUxAm86Q_UI1aHgEvD9KNpnMqv2VE11QjlRaLwxAw"
 }
