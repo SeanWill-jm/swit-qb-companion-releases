@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.142",
+  "version": "2.0.0-beta.143",
   "channel": "beta",
   "date": "2026-12-01",
-  "notes": "## Reconcile helper: downloads from the 1st of the month each time\r\n\r\n- A download that starts on the 1st each time (NCB's MT940) repeats the lines already uploaded, with those since: only the new lines are added to the month's statement – also a line the bank posted late, dated before the last upload's end.\r\n- Lines are recognised by their date, amount, description and reference (not the running balance, which a late line changes for every line after it). The statement's lines are put back in date order and take the latest download's running balance.\r\n- Includes 2.0.0-beta.141 (a few days' download compared over its own dates; downloads build up the month).",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.142/SWITQBCompanion_WindowsApp_2.0.0-beta.142.zip",
-  "sha256": "4ce9226b9f29e1bdaefa268de212c791eeb7bc58643463f85d3b4f964f7eb77e",
-  "size": 1841115,
-  "sig": "Rar07wn1aGEtGeSEYExLodMjQJ5ZK9xVwBdOdY2i9BEW9CTMVOWxbbti_TtRsNSoHJ_CVPq1jbw1dSATk66qBg"
+  "notes": "## Reconcile helper: a download from the 1st extends the statement back; why a recorded line is not matched\r\n\r\n- A download from the 1st after one that began later (e.g. 27 Nov – 1 Dec, then 1 Nov – 1 Dec) is added to that statement, which now starts on the 1st with that download's opening balance.\r\n- **Fix:** a line recorded here showed *press Compare again* even when QuickBooks was already read after it was sent. It now says why it is not matched: recorded from another bank account (with how to correct it), or changed or deleted in QuickBooks. The banner at the top counts only lines sent after the comparison was read.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.143/SWITQBCompanion_WindowsApp_2.0.0-beta.143.zip",
+  "sha256": "46e7c5442744eb1eeb8b3f96263a3be83cfd263496b1ed7d3405ea6c5d0d40dd",
+  "size": 1842828,
+  "sig": "qBk2l-P7uMVOwqhFCvdvnkMo2jMoG5PwVhES0ipElph7zP19nep_r-JYWsXCRFP2jyUuX49_sk7OlvOAV0t4Aw"
 }
