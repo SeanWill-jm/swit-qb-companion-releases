@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.140",
+  "version": "2.0.0-beta.141",
   "channel": "beta",
-  "date": "2026-11-29",
-  "notes": "## Treasurer's report: each section on its own page\r\n\r\n- The PDF and Excel start each section on a new page: the bank accounts, the club payables, and the accounts receivable.\r\n- The PDF's later pages carry the club's name and the report's month at the top; the Excel has page breaks between the sections.\r\n- A section switched off on the Show bar is left out, with no blank page.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.140/SWITQBCompanion_WindowsApp_2.0.0-beta.140.zip",
-  "sha256": "5acefaa7bd9bcb2f100588006ae461549eac3869bdaf2a88a03b06fe0d5f30c6",
-  "size": 1832202,
-  "sig": "0RrRzqEdZJkZCtkCGvTolNjLcZqx7RbnZ_UprDlMO1PZnGUxAm86Q_UI1aHgEvD9KNpnMqv2VE11QjlRaLwxAw"
+  "date": "2026-12-01",
+  "notes": "## Reconcile helper: a few days' download compared over its own dates; downloads build up the month\r\n\r\n- **Fix:** a statement file covering only a few days (e.g. NCB's MT940 for 27–30 Nov) was compared from the 1st of the month, so QuickBooks' earlier entries showed as *In QuickBooks, not on the statement*. A file is now compared from its own opening balance's date (MT940, and NCB / Scotiabank downloads that state their dates).\r\n- **Downloads build up the month:** a later download for the same account and month that carries on the latest statement here (opening = its closing, or repeating some lines and adding later ones) is added to it; the upload screen says so and the comparison covers the month so far. A download overlapping several statements is kept on its own. Compare again leaves such a statement as it is. Logged.\r\n- Database schema 58.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.141/SWITQBCompanion_WindowsApp_2.0.0-beta.141.zip",
+  "sha256": "4d56f866cfc0f04a7900514605c38a7c19d8a609fd3c9bb63e948a3dae203ab1",
+  "size": 1839443,
+  "sig": "2c0CXUub1rI4YBxMEKFCm31HkF4j8FMiCaBtGfNe0Hd3o86HfXZLkNyAUkpHvp93rJsJf1Q0Og4zIEeseRw-Cw"
 }
