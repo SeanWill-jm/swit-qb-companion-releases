@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.141",
+  "version": "2.0.0-beta.142",
   "channel": "beta",
   "date": "2026-12-01",
-  "notes": "## Reconcile helper: a few days' download compared over its own dates; downloads build up the month\r\n\r\n- **Fix:** a statement file covering only a few days (e.g. NCB's MT940 for 27–30 Nov) was compared from the 1st of the month, so QuickBooks' earlier entries showed as *In QuickBooks, not on the statement*. A file is now compared from its own opening balance's date (MT940, and NCB / Scotiabank downloads that state their dates).\r\n- **Downloads build up the month:** a later download for the same account and month that carries on the latest statement here (opening = its closing, or repeating some lines and adding later ones) is added to it; the upload screen says so and the comparison covers the month so far. A download overlapping several statements is kept on its own. Compare again leaves such a statement as it is. Logged.\r\n- Database schema 58.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.141/SWITQBCompanion_WindowsApp_2.0.0-beta.141.zip",
-  "sha256": "4d56f866cfc0f04a7900514605c38a7c19d8a609fd3c9bb63e948a3dae203ab1",
-  "size": 1839443,
-  "sig": "2c0CXUub1rI4YBxMEKFCm31HkF4j8FMiCaBtGfNe0Hd3o86HfXZLkNyAUkpHvp93rJsJf1Q0Og4zIEeseRw-Cw"
+  "notes": "## Reconcile helper: downloads from the 1st of the month each time\r\n\r\n- A download that starts on the 1st each time (NCB's MT940) repeats the lines already uploaded, with those since: only the new lines are added to the month's statement – also a line the bank posted late, dated before the last upload's end.\r\n- Lines are recognised by their date, amount, description and reference (not the running balance, which a late line changes for every line after it). The statement's lines are put back in date order and take the latest download's running balance.\r\n- Includes 2.0.0-beta.141 (a few days' download compared over its own dates; downloads build up the month).",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.142/SWITQBCompanion_WindowsApp_2.0.0-beta.142.zip",
+  "sha256": "4ce9226b9f29e1bdaefa268de212c791eeb7bc58643463f85d3b4f964f7eb77e",
+  "size": 1841115,
+  "sig": "Rar07wn1aGEtGeSEYExLodMjQJ5ZK9xVwBdOdY2i9BEW9CTMVOWxbbti_TtRsNSoHJ_CVPq1jbw1dSATk66qBg"
 }
