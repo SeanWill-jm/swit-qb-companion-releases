@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.153",
+  "version": "2.0.0-beta.154",
   "channel": "beta",
   "date": "2026-12-02",
-  "notes": "## Payslip styles, with preview\r\n\r\n- **Payslip style** (Settings → Payroll, or the box on a pay run): Standard, Year to date, Pay advice, Detailed or Simple.\r\n- **Preview** beside the setting shows a sample payslip in the chosen style before you save.\r\n- New Standard payslip layout and worker **Job title**. Database schema 63.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.153/SWITQBCompanion_WindowsApp_2.0.0-beta.153.zip",
-  "sha256": "1b9b4db20df82169000da98d60390c96cab89578675f3687da7a0a608f53e573",
-  "size": 2126829,
-  "sig": "6JBHhqfnYi8rEzzGRCC-oA6Y_9CilSbQZYkb3lJqcm1yHXWZZfIS-0xE_ksmyntt-43DoZdSKjffDfvgO2KoBA"
+  "notes": "## Payslip styles, with preview\r\n\r\n- **Payslip style** (Settings → Payroll, or the box on a pay run): Standard, Year to date, Pay advice, Detailed or Simple.\r\n- **Preview** beside the setting opens a sample payslip in the chosen style, in the viewer, before you save.\r\n- New Standard payslip layout and worker **Job title**. Database schema 63.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.154/SWITQBCompanion_WindowsApp_2.0.0-beta.154.zip",
+  "sha256": "1083dfb45f691fe3c8e372c2c4673068ccbea1ec64017a127602093565f6b869",
+  "size": 2127072,
+  "sig": "e2jQc3QaOWUY98CCfNoeOpaHIgPgGeB8tJXER9nb85SkriEPUaii7hPjxxbImwcvZ8gAyUNJTCyiYq8ziESNAA"
 }
