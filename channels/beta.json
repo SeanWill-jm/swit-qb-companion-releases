@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.148",
+  "version": "2.0.0-beta.149",
   "channel": "beta",
   "date": "2026-12-02",
-  "notes": "## Favourites can be moved, payroll test runs, TAJ's S01 form\r\n\r\n- **Favourites bar:** move the chips – drag with the mouse; on a phone or tablet press and hold, then drag; or Alt+← / Alt+→ from the keyboard. Saved for you straight away.\r\n- **Payroll test runs** (beta.146): try a pay run without anything being kept; Discard it or Make it a real pay run.\r\n- **S01 form (PDF)** (beta.147): TAJ's own S01 filled in for the month from the Statutory Payroll pay runs. Employer TRN, NIS reference, contact details and declarant under Settings → Payroll.\r\n- Database schema 62.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.148/SWITQBCompanion_WindowsApp_2.0.0-beta.148.zip",
-  "sha256": "3c110e4afc571e1906b77138264b3c50d8a4bb7eca1d5800229919dc08ddf8da",
-  "size": 2099665,
-  "sig": "8oSmYu_CxD-ihb02ZFnlUeQol1MTZ7oM-v7vfBVMe4wmJSq11_d0YFr1GEWJpnpnikgiHJBiJLJmWzPgqJNyAQ"
+  "notes": "## Worker photo, Favourites can be moved, payroll test runs, TAJ's S01 form\r\n\r\n- **Worker photo:** a passport-sized box on each worker – click (or the camera on a phone), drop or paste a picture; cropped to passport shape. Shown small in the Workers list.\r\n- **Favourites bar:** move the chips – drag with the mouse; on a phone or tablet press and hold, then drag; or Alt+← / Alt+→.\r\n- **Payroll test runs:** try a pay run without anything being kept; Discard it or Make it a real pay run.\r\n- **S01 form (PDF):** TAJ's own S01 filled in for the month. Employer TRN, NIS reference, contact details and declarant under Settings → Payroll.\r\n- Database schema 62.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.149/SWITQBCompanion_WindowsApp_2.0.0-beta.149.zip",
+  "sha256": "f7f2bd4e0ec153976a4ef52b0bb6cf96f9538233676db1a6695a4a34e587082e",
+  "size": 2102838,
+  "sig": "zncBN_H5AGiL71o7aYaFDwQ9CtG62dDngnC8TEvwKpY0hddcKlgOqq6ay2BeMuTOlJs3ypsdp4nRhzGvegj3Cg"
 }
