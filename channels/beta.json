@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.150",
+  "version": "2.0.0-beta.151",
   "channel": "beta",
   "date": "2026-12-02",
-  "notes": "## New payslip layout\r\n\r\n- **Payslip redesigned:** Monthly (Weekly, Fortnightly, Semi-monthly) Payslip heading; Employee & Payroll Details band; Earnings and Deductions side by side with totals; NET PAY bar in JMD; payment, employer contributions and balances below.\r\n- **Job title** on each worker (Quick setup and the worker import), shown on the payslip.\r\n- Database schema 63.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.150/SWITQBCompanion_WindowsApp_2.0.0-beta.150.zip",
-  "sha256": "0cdac3d7710fecac97c519dd5ef97da14405a33498fe3dd6618cdf52aca9b817",
-  "size": 2116739,
-  "sig": "otShlXMb8A6IFFW3Fdtjmnp9t1CmeSCpgRBkEzP0vp8KZ9zK-lYjK8uGEIk27f4Fy3FuO5CqixiAPVXy7P6tAg"
+  "notes": "## Payslip styles\r\n\r\n- **Payslip style** (Settings → Payroll): Standard, Year to date (Payments / Deductions / To date with this year's totals), Pay advice (teal, hours and rate, year to date, details strip) or Simple.\r\n- **Payslip style** box on each pay run to view or print in another style.\r\n- New payslip layout and worker **Job title** (from beta.150). Database schema 63.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.151/SWITQBCompanion_WindowsApp_2.0.0-beta.151.zip",
+  "sha256": "fa8a1349a67184e7049127d1ab1e4d03b6f0d1dfbe68a1e8bde6b13e846cabeb",
+  "size": 2123707,
+  "sig": "hWuZnVIgkWWsJ8vyVirIHyntpmO9f1x4oj45HpLe_ilU9PbbfAHWMDSs5il0w4CGJQpLg6vov2269YnL4-jiAA"
 }
