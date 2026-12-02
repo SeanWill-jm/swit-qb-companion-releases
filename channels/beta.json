@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.149",
+  "version": "2.0.0-beta.150",
   "channel": "beta",
   "date": "2026-12-02",
-  "notes": "## Worker photo, Favourites can be moved, payroll test runs, TAJ's S01 form\r\n\r\n- **Worker photo:** a passport-sized box on each worker – click (or the camera on a phone), drop or paste a picture; cropped to passport shape. Shown small in the Workers list.\r\n- **Favourites bar:** move the chips – drag with the mouse; on a phone or tablet press and hold, then drag; or Alt+← / Alt+→.\r\n- **Payroll test runs:** try a pay run without anything being kept; Discard it or Make it a real pay run.\r\n- **S01 form (PDF):** TAJ's own S01 filled in for the month. Employer TRN, NIS reference, contact details and declarant under Settings → Payroll.\r\n- Database schema 62.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.149/SWITQBCompanion_WindowsApp_2.0.0-beta.149.zip",
-  "sha256": "f7f2bd4e0ec153976a4ef52b0bb6cf96f9538233676db1a6695a4a34e587082e",
-  "size": 2102838,
-  "sig": "zncBN_H5AGiL71o7aYaFDwQ9CtG62dDngnC8TEvwKpY0hddcKlgOqq6ay2BeMuTOlJs3ypsdp4nRhzGvegj3Cg"
+  "notes": "## New payslip layout\r\n\r\n- **Payslip redesigned:** Monthly (Weekly, Fortnightly, Semi-monthly) Payslip heading; Employee & Payroll Details band; Earnings and Deductions side by side with totals; NET PAY bar in JMD; payment, employer contributions and balances below.\r\n- **Job title** on each worker (Quick setup and the worker import), shown on the payslip.\r\n- Database schema 63.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.150/SWITQBCompanion_WindowsApp_2.0.0-beta.150.zip",
+  "sha256": "0cdac3d7710fecac97c519dd5ef97da14405a33498fe3dd6618cdf52aca9b817",
+  "size": 2116739,
+  "sig": "otShlXMb8A6IFFW3Fdtjmnp9t1CmeSCpgRBkEzP0vp8KZ9zK-lYjK8uGEIk27f4Fy3FuO5CqixiAPVXy7P6tAg"
 }
