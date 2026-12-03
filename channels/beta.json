@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.162",
+  "version": "2.0.0-beta.163",
   "channel": "beta",
   "date": "2026-12-03",
-  "notes": "## 2.0.0-beta.162 – Fix: worker address\r\n\r\nRelease 2.0.0-beta.162 (pre-release) – 3 December 2026\r\n\r\n- The worker's own **Address** is under **Quick setup** with their other details.\r\n- The **Next of kin** panel holds only the next of kin: name, relationship, telephone, e-mail and their address.\r\n- The Relationship box is the same width as the other fields.\r\n- No database change.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.162/SWITQBCompanion_WindowsApp_2.0.0-beta.162.zip",
-  "sha256": "76d4e410db48d3af391819c482b4a647e4bc8566bfcb31ef5073913a5ea4175e",
-  "size": 2648162,
-  "sig": "SuzXcyK4dshdNEZ2CIfnceCAmpKH_Q7siHwngXvL7hmlSXMXXngEciCvcNrXvuOB9t8f0xTSdBNHsJ2NRMV9BQ"
+  "notes": "## v2.0.0-beta.163 – Pay runs: drafts save themselves\r\n\r\nRelease 2.0.0-beta.163 (pre-release) – 3 December 2026\r\n\r\n- **Fixed:** figures typed on a draft pay run were lost when the page was left or refreshed before *Work it out again*, and a payslip preview showed 0.00 for them.\r\n- A draft pay run (real or test) **saves itself** a moment after each change and works the figures out again (*Draft saved hh:mm* beside the buttons).\r\n- **Save draft** (was *Work it out again*) and **Run payroll** (was *Finalise*).\r\n- **Preview payslip / Preview all payslips** save the draft first.\r\n- Leaving a page through the menu or a link with changes not saved: a draft pay run is saved first, and any other page asks. The browser warns before closing or refreshing with changes not saved.\r\n- No database change.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.163/SWITQBCompanion_WindowsApp_2.0.0-beta.163.zip",
+  "sha256": "0ec25abc85165f3343cbe996dc1b028ec1cf3f79450b684f75f3f3dc40dfb974",
+  "size": 2650366,
+  "sig": "0nA_9vU7kQZ08wiOcKLwA3Z7h1brV9y1pDZlcBoQxyW1T9fm0J_17oaL2oFrpGZ122U10XdT3XeOrL8s-5bUAQ"
 }
