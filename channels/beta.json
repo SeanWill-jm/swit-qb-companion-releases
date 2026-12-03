@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.160",
+  "version": "2.0.0-beta.161",
   "channel": "beta",
   "date": "2026-12-03",
-  "notes": "Next of KIN, Documents and ID added to payroll feature.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.160/SWITQBCompanion_WindowsApp_2.0.0-beta.160.zip",
-  "sha256": "ea28efeb31b454ee37ce3900dcdc0e033d60de08b2014c13d45afd9d066f7be0",
-  "size": 2643831,
-  "sig": "7wmADXCBALAS9UEDaRzMU9dezSHULkBUvrKc-xpK732gSR2jXmdnOixF4W2U1O_Vo-iVJ6CPI5rzn3G_tIkDBw"
+  "notes": "## v2.0.0-beta.161 – Crop pictures\r\n\r\nRelease 2.0.0-beta.161 (pre-release) – 3 December 2026\r\n\r\n- **Crop and turn pictures:** ✂ on any picture or screenshot when attaching it, in every attach box in the app.\r\n- **✂ Crop** on a worker's saved ID or document picture: the cropped copy replaces it, and the original stays in the audit trail.\r\n- Shapes to choose from: ID card (landscape or upright), passport photo, square, A4 page. Turn left or right; Whole picture to start again.\r\n- **Worker's photo:** choose the part of the picture, in passport shape, before it is saved.\r\n- No database change.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.161/SWITQBCompanion_WindowsApp_2.0.0-beta.161.zip",
+  "sha256": "f76f152e33d3bc46db35d9c99766c125ecadd6592f995569ea4e5d5fc87f5db5",
+  "size": 2648001,
+  "sig": "pSEC0zvEhuOVuooim5D2L1b9cI_NHonoiZ0DqghB1XQK_RWiZv56PW4eLk4F6Qfc8ax6rCzR5I5zJvsRRAQkDw"
 }
