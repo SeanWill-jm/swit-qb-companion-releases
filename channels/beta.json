@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.157",
+  "version": "2.0.0-beta.159",
   "channel": "beta",
   "date": "2026-12-03",
-  "notes": "## S02 – Employer's Annual Return\r\n\r\n- **Payroll reports → Annual return (S02):** Schedule A for every Statutory Payroll worker (gross, pension, weekly contributions, NIS, NHT, Education Tax, PAYE) and Section B (due, already paid, balance). Export to Excel (CSV).\r\n- **S02 form (PDF):** TAJ's own S02 filled in – page 1 and Schedule A (up to 43 workers). Print the schedules on legal paper.\r\n- Also in this release: several companies on one server; vendor statements from Excel/CSV; payslip styles.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.157/SWITQBCompanion_WindowsApp_2.0.0-beta.157.zip",
-  "sha256": "2be3f7a9c050e63b4978eef7d1357cf5742aec82ddff96c71ec1a8b6a1dc279c",
-  "size": 2582941,
-  "sig": "Gd8ZbFi39AkqxHsdND8ptLWigHZ_ktZd0Ej7QYCAjhhTsB7tMw1OxUpXHju2PULYPr0QesUhTHKjE74JWD41CA"
+  "notes": "## Third-party loans\r\n\r\n- **Third-party loan** on a worker: lender, loan no., total and balance, repaid each pay, as a monthly instalment spread over the pay schedule, or from the first pay of each month. Named on the payslip; stops when paid off.\r\n- **Payroll reports → Lenders (to pay over):** each lender's total for the period, worker by worker. Export to Excel (CSV).\r\n- Any deduction can be marked \"Paid over to a lender\" (Pay items).\r\n- Also in this release: S01 Excel upload in TAJ's template; S02 annual return; several companies on one server. Database schema 65.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.159/SWITQBCompanion_WindowsApp_2.0.0-beta.159.zip",
+  "sha256": "1e28d0ee264c68f82bdf4989496961546477aa4df4c4351b4dc68a928763b665",
+  "size": 2599028,
+  "sig": "KMYULJtzjB17JWq8-9PSgR8a0pXWUQ0Db6uLiu6j_rfo92ZJ5SpUNHIqN7EnbdCq1l4HH-arVK5rVYlvrsYZBw"
 }
