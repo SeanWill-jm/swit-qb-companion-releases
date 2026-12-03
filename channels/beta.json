@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.159",
+  "version": "2.0.0-beta.160",
   "channel": "beta",
   "date": "2026-12-03",
-  "notes": "## Third-party loans\r\n\r\n- **Third-party loan** on a worker: lender, loan no., total and balance, repaid each pay, as a monthly instalment spread over the pay schedule, or from the first pay of each month. Named on the payslip; stops when paid off.\r\n- **Payroll reports → Lenders (to pay over):** each lender's total for the period, worker by worker. Export to Excel (CSV).\r\n- Any deduction can be marked \"Paid over to a lender\" (Pay items).\r\n- Also in this release: S01 Excel upload in TAJ's template; S02 annual return; several companies on one server. Database schema 65.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.159/SWITQBCompanion_WindowsApp_2.0.0-beta.159.zip",
-  "sha256": "1e28d0ee264c68f82bdf4989496961546477aa4df4c4351b4dc68a928763b665",
-  "size": 2599028,
-  "sig": "KMYULJtzjB17JWq8-9PSgR8a0pXWUQ0Db6uLiu6j_rfo92ZJ5SpUNHIqN7EnbdCq1l4HH-arVK5rVYlvrsYZBw"
+  "notes": "Next of KIN, Documents and ID added to payroll feature.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.160/SWITQBCompanion_WindowsApp_2.0.0-beta.160.zip",
+  "sha256": "ea28efeb31b454ee37ce3900dcdc0e033d60de08b2014c13d45afd9d066f7be0",
+  "size": 2643831,
+  "sig": "7wmADXCBALAS9UEDaRzMU9dezSHULkBUvrKc-xpK732gSR2jXmdnOixF4W2U1O_Vo-iVJ6CPI5rzn3G_tIkDBw"
 }
