@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.164",
+  "version": "2.0.0-beta.165",
   "channel": "beta",
   "date": "2026-12-04",
-  "notes": "## 2.0.0-beta.164 – Fix: payslip days/hours column\r\n\r\nRelease 2.0.0-beta.164 (pre-release) – 3 December 2026\r\n\r\n- **Fixed:** the Pay advice and Detailed payslips always headed the quantity column *HOURS*, even for a worker paid by the day.\r\n- It now says **DAYS** (paid by the day; absence and leave), **HOURS** (paid by the hour; overtime), or **DAYS/HRS** when a payslip has both.\r\n- No database change.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/2.0.0-beta.164/SWITQBCompanion_WindowsApp_2.0.0-beta.164.zip",
-  "sha256": "966b7ea70eec0af2a185395baa62717aba48dda47aefc181c34edf3dc7016a7f",
-  "size": 2651458,
-  "sig": "sqyrwnwHw8GX9s0tYaqBB2MBCujO7Kq0UGBE4BrJgVAV4HPiUJeDjstHxupBhlwq-0H-zzX08EQvOmnuFIByAA"
+  "notes": "## Fix: NCB's MT940 for a whole month read without a false warning\r\n\r\n- NCB writes the brought-forward balance of some parts of a long MT940 with a float's tail (e.g. `2749626,9499999997` for 2,749,626.95). These were cut at the cent instead of rounded, so the statement was wrongly flagged (\"Each part of the statement agrees… the lines add up to 6.00\"). They are now rounded to the cent.\r\n- NCB dates the opening balance with the download's date (e.g. 2 Nov) while the first line is from 1 Nov: the statement now starts on the earliest line or value date.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.165/SWITQBCompanion_WindowsApp_2.0.0-beta.165.zip",
+  "sha256": "174de8b6d8492e046a4012cec955ed17c0e1d7c9a57943eb6c1996215bc3aede",
+  "size": 2645455,
+  "sig": "J4zYK0KOpzGivy1g9sdVu6dkaQwWVd9iKI1wZdhUvKPRCjC7ylDM7EQHyU6jlDkjHZ0eddIzDDGIlPA7irb9Ag"
 }
