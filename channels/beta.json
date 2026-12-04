@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.165",
+  "version": "2.0.0-beta.169",
   "channel": "beta",
   "date": "2026-12-04",
-  "notes": "## Fix: NCB's MT940 for a whole month read without a false warning\r\n\r\n- NCB writes the brought-forward balance of some parts of a long MT940 with a float's tail (e.g. `2749626,9499999997` for 2,749,626.95). These were cut at the cent instead of rounded, so the statement was wrongly flagged (\"Each part of the statement agrees… the lines add up to 6.00\"). They are now rounded to the cent.\r\n- NCB dates the opening balance with the download's date (e.g. 2 Nov) while the first line is from 1 Nov: the statement now starts on the earliest line or value date.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.165/SWITQBCompanion_WindowsApp_2.0.0-beta.165.zip",
-  "sha256": "174de8b6d8492e046a4012cec955ed17c0e1d7c9a57943eb6c1996215bc3aede",
-  "size": 2645455,
-  "sig": "J4zYK0KOpzGivy1g9sdVu6dkaQwWVd9iKI1wZdhUvKPRCjC7ylDM7EQHyU6jlDkjHZ0eddIzDDGIlPA7irb9Ag"
+  "notes": "**Version 2.0.0-beta.169**\r\n\r\n- **Settings → Payroll → PayrollPostAs = Bill:** when a pay run is sent to QuickBooks, each worker kept there as a **Vendor** gets a **bill** for their net pay (Ref. no. the payslip number, dated the pay date, due on the scheduled date if later):\r\n  - the pay **split by the vendor's analytic plan** (each plan line's account and class), else by the vendor's default accounts, else to the pay item's account;\r\n  - reimbursements to their account; the deductions (PAYE, NIS, NHT, Education Tax, pension, loans) as minus lines to the payable accounts.\r\n- Workers kept as **Employees** stay on the journal entry as before; the journal entry also carries the employer's contributions (and is skipped when it would be empty).\r\n- The bill is open here at once: **Pay by payment voucher…** pays it (a bill payment), or put it on a requisition with *Add from QuickBooks bills…*; either way the payslip shows it paid, and a reversal makes it owed again.\r\n- Reopened and finalised again, the **same bill is changed**; void (or a worker taken off or made an Employee), the bill is removed. **Journal (CSV)** lists each bill under the journal. Never sent twice.\r\n- The pay run shows a **Bills in QuickBooks** panel with each bill's state.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.169/SWITQBCompanion_WindowsApp_2.0.0-beta.169.zip",
+  "sha256": "ca2fe3b6589c30abcf5a64d02ae379ee2138110f20d4f0fa9b6898ca06891f11",
+  "size": 2675980,
+  "sig": "ViyTdlQJGUQ2eTgt8uk_RlmiDZdkApeulr_KXucqdj575c7s5drqeMmm-xjw4rkOKgcGWBUxsYk6BgkmkIWMDA"
 }
