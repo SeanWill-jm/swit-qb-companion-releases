@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.163",
+  "version": "2.0.0-beta.164",
   "channel": "beta",
-  "date": "2026-12-03",
-  "notes": "## v2.0.0-beta.163 – Pay runs: drafts save themselves\r\n\r\nRelease 2.0.0-beta.163 (pre-release) – 3 December 2026\r\n\r\n- **Fixed:** figures typed on a draft pay run were lost when the page was left or refreshed before *Work it out again*, and a payslip preview showed 0.00 for them.\r\n- A draft pay run (real or test) **saves itself** a moment after each change and works the figures out again (*Draft saved hh:mm* beside the buttons).\r\n- **Save draft** (was *Work it out again*) and **Run payroll** (was *Finalise*).\r\n- **Preview payslip / Preview all payslips** save the draft first.\r\n- Leaving a page through the menu or a link with changes not saved: a draft pay run is saved first, and any other page asks. The browser warns before closing or refreshing with changes not saved.\r\n- No database change.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.163/SWITQBCompanion_WindowsApp_2.0.0-beta.163.zip",
-  "sha256": "0ec25abc85165f3343cbe996dc1b028ec1cf3f79450b684f75f3f3dc40dfb974",
-  "size": 2650366,
-  "sig": "0nA_9vU7kQZ08wiOcKLwA3Z7h1brV9y1pDZlcBoQxyW1T9fm0J_17oaL2oFrpGZ122U10XdT3XeOrL8s-5bUAQ"
+  "date": "2026-12-04",
+  "notes": "## 2.0.0-beta.164 – Fix: payslip days/hours column\r\n\r\nRelease 2.0.0-beta.164 (pre-release) – 3 December 2026\r\n\r\n- **Fixed:** the Pay advice and Detailed payslips always headed the quantity column *HOURS*, even for a worker paid by the day.\r\n- It now says **DAYS** (paid by the day; absence and leave), **HOURS** (paid by the hour; overtime), or **DAYS/HRS** when a payslip has both.\r\n- No database change.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/2.0.0-beta.164/SWITQBCompanion_WindowsApp_2.0.0-beta.164.zip",
+  "sha256": "966b7ea70eec0af2a185395baa62717aba48dda47aefc181c34edf3dc7016a7f",
+  "size": 2651458,
+  "sig": "sqyrwnwHw8GX9s0tYaqBB2MBCujO7Kq0UGBE4BrJgVAV4HPiUJeDjstHxupBhlwq-0H-zzX08EQvOmnuFIByAA"
 }
