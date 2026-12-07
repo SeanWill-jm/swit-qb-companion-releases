@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.171",
+  "version": "2.0.0-beta.172",
   "channel": "beta",
   "date": "2026-12-07",
-  "notes": "**Version 2.0.0-beta.171**\r\n\r\n- **Settings → Licence** shows this server's **Installation ID** (with **Copy**): made from Windows' machine ID, the computer's hardware (SMBIOS) ID and this company's data folder, so each company on a server has its own. It is also written to server.log at start.\r\n- SWIT can make a licence for that ID (Licence Manager: new **Installation ID** box; the .lic file says *Server:*). The licence page shows *Server: This server*.\r\n- It works where at least two of the three parts agree: a new motherboard, Windows installed again or the data folder moved does not stop it.\r\n- **On another server** (a copied licence, or a backup restored elsewhere): it works for the licence's grace days from the day it is first seen there, with a warning to the Admin on the dashboard and in Settings, then the modules are **read-only** until SWIT issues a licence for the new Installation ID. Back on its own server, it is fine again.\r\n- A licence for another server is refused when imported. Licences without an Installation ID work on any server, as before.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.171/SWITQBCompanion_WindowsApp_2.0.0-beta.171.zip",
-  "sha256": "2399fc798acadf153e0e43dadbb7474b0017a5d2fc0246965237b7e3cd838763",
-  "size": 2684079,
-  "sig": "n0LCiT5pdk4a3Tg6NfMzDPZYLGYFiARYJJnoO9we7iwaYc3ier9My2hb2g3_J4jn7u-5pTA1_p39UAFfiS5uCw"
+  "notes": "**Version 2.0.0-beta.172**\r\n\r\n- **Found:** the **Waiting in Undeposited Funds** panel (Lodgements) now flags, in red, every customer payment or sales receipt that is in a lodgement here already sent to QuickBooks, yet QuickBooks still lists in Make Deposits – its deposit there no longer holds it. Each is named with its lodgement, and its row says *not in its deposit in QuickBooks*.\r\n- **Fixed in one click:** **Put them in their deposits in QuickBooks** (Accounts, Finance Manager, Admin) changes each of those lodgements' deposit in QuickBooks (the same deposit) to hold exactly its payments and lines again, then reads the list again. Logged.\r\n- **One cause stopped:** a change sent from here to a sales receipt that is in a lodgement named its Deposit To (Undeposited Funds) again, and QuickBooks then took it out of the deposit. A lodged sale's change now leaves Deposit To alone.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.172/SWITQBCompanion_WindowsApp_2.0.0-beta.172.zip",
+  "sha256": "69d61f04d81280778e281dc161887f7cb64d4dbabc8aea203f636f1aae3ba316",
+  "size": 2686992,
+  "sig": "DBe09F1sPug_uJ8JXgRWJzmsnreFeOZ4xRIpvQDz9Ny4HWlyE_aveJKBfsXWpUM6VQpET5xmJ5Js3cC9D2-NCA"
 }
