@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.177",
+  "version": "2.0.0-beta.179",
   "channel": "beta",
   "date": "2026-12-08",
-  "notes": "**Version 2.0.0-beta.177**\r\n\r\n- A bank line recorded here (e.g. as a lodgement) and sent to QuickBooks stayed under *On the statement, not in QuickBooks* – \"In QuickBooks, but not in … when QuickBooks was read\" – when the line had been **unmatched before** (kept apart from an earlier match, e.g. to a deposit since deleted in QuickBooks). Recording it is a choice made after the unmatch, so it is now matched to what it was recorded as.\r\n- An unmatch whose QuickBooks entries are gone (deleted there) no longer keeps its bank line apart.\r\n- When QuickBooks' register gives no TxnID, a line recorded here is matched to the entry quoting its number (e.g. *LD-2026-000028* in the deposit's memo) for the line's amount.\r\n- Press **Compare again** on the statement after updating.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.177/SWITQBCompanion_WindowsApp_2.0.0-beta.177.zip",
-  "sha256": "03dfbea54adeae9b63b67b86fc9885ed1e2779776fedbacfa72c72e9233bdb66",
-  "size": 2693624,
-  "sig": "AZ100xsoV4t8G6PONRCSeVm27xZKA8kte2aaNvts_Xo6lkMd_dFPbmUzfKK8lmiUNRgaMYx9RBAeQ7smcvbWCQ"
+  "notes": "**Version 2.0.0-beta.179**\r\n\r\n**What changed**\r\n- The notes for versions 2.0.0-beta.144 to 2.0.0-beta.177 have been rewritten in plain language. Each one now says what was wrong (or what is new), what changed, and what you need to do.\r\n- You can read them under **What's new** in the account menu.\r\n- The short note that appears after an update now shows whole sentences, even for a version written without bullet points.\r\n\r\n**What to do**\r\nNothing.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.179/SWITQBCompanion_WindowsApp_2.0.0-beta.179.zip",
+  "sha256": "4df39bb2c1a2cfc32c0468ba2bcdde575fde96ff2e5fddb7edf35876c72e5158",
+  "size": 2697334,
+  "sig": "F-eHI_C-Q1nnB2c7bL7V2Rz3iDzVv6Sr5M-PcZu1NiMiIbNYrQXE4u4Uv45LakiDeDP04O1ZchPeMi7MgvoXDg"
 }
