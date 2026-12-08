@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.172",
+  "version": "2.0.0-beta.173",
   "channel": "beta",
-  "date": "2026-12-07",
-  "notes": "**Version 2.0.0-beta.172**\r\n\r\n- **Found:** the **Waiting in Undeposited Funds** panel (Lodgements) now flags, in red, every customer payment or sales receipt that is in a lodgement here already sent to QuickBooks, yet QuickBooks still lists in Make Deposits – its deposit there no longer holds it. Each is named with its lodgement, and its row says *not in its deposit in QuickBooks*.\r\n- **Fixed in one click:** **Put them in their deposits in QuickBooks** (Accounts, Finance Manager, Admin) changes each of those lodgements' deposit in QuickBooks (the same deposit) to hold exactly its payments and lines again, then reads the list again. Logged.\r\n- **One cause stopped:** a change sent from here to a sales receipt that is in a lodgement named its Deposit To (Undeposited Funds) again, and QuickBooks then took it out of the deposit. A lodged sale's change now leaves Deposit To alone.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.172/SWITQBCompanion_WindowsApp_2.0.0-beta.172.zip",
-  "sha256": "69d61f04d81280778e281dc161887f7cb64d4dbabc8aea203f636f1aae3ba316",
-  "size": 2686992,
-  "sig": "DBe09F1sPug_uJ8JXgRWJzmsnreFeOZ4xRIpvQDz9Ny4HWlyE_aveJKBfsXWpUM6VQpET5xmJ5Js3cC9D2-NCA"
+  "date": "2026-12-08",
+  "notes": "**Version 2.0.0-beta.173**\r\n\r\n- **Check in QuickBooks** on a lodgement already in QuickBooks reads its deposit there and says whether it is as here: still there (not deleted), in the same bank account, on the same date, for the same total, and holding each of its payments. Each difference is listed.\r\n- **Make QuickBooks match** (Accounts, Finance Manager, Admin): a deposit deleted in QuickBooks is added again with its payments; one changed there (bank, date, a payment taken out) is changed back – the same deposit. Then it checks again. Logged.\r\n- The Reconcile helper, for a lodgement sent to QuickBooks but not in the account's register, now says to open it and press **Check in QuickBooks**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.173/SWITQBCompanion_WindowsApp_2.0.0-beta.173.zip",
+  "sha256": "86008bb3c5baf055f5dc3c7b16c409d86cd47cadb191da3ecccb715a2d255992",
+  "size": 2689181,
+  "sig": "2Jd9r6_fPyQBZp46eRuTb_UkkigaJaxdgT9y3bn9gmlBmRmSsf4tR7G2QgSHEpjY4BjzuwzrH2J0lSWzjIPbAA"
 }
