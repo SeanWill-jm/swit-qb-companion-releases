@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.175",
+  "version": "2.0.0-beta.177",
   "channel": "beta",
   "date": "2026-12-08",
-  "notes": "**Version 2.0.0-beta.175**\r\n\r\n- Voiding here a lodgement (or payment, sales receipt, bill, card charge, transfer, journal entry, payroll cheque or bill) that was **already deleted in QuickBooks by hand** showed *Not removed from QuickBooks – error 3120: Object … cannot be found*. It is now taken as removed – which is what voiding wanted – and shows *Removed from QuickBooks*; the log says it was already deleted there.\r\n- One already showing the error: press **Try again** on it.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.175/SWITQBCompanion_WindowsApp_2.0.0-beta.175.zip",
-  "sha256": "b8555e4c7e02d0eccbef12032f6d2b9904ba5bba41f6d0724b28f29899c26c39",
-  "size": 2691558,
-  "sig": "2YN0oigRGznKKL_B35gPdJtsLQLYJbd2T8QgvqWsKRgDvNsq35OTKVi4ZYp2rb_NaB2RIT-xIq35054VFN04Dw"
+  "notes": "**Version 2.0.0-beta.177**\r\n\r\n- A bank line recorded here (e.g. as a lodgement) and sent to QuickBooks stayed under *On the statement, not in QuickBooks* – \"In QuickBooks, but not in … when QuickBooks was read\" – when the line had been **unmatched before** (kept apart from an earlier match, e.g. to a deposit since deleted in QuickBooks). Recording it is a choice made after the unmatch, so it is now matched to what it was recorded as.\r\n- An unmatch whose QuickBooks entries are gone (deleted there) no longer keeps its bank line apart.\r\n- When QuickBooks' register gives no TxnID, a line recorded here is matched to the entry quoting its number (e.g. *LD-2026-000028* in the deposit's memo) for the line's amount.\r\n- Press **Compare again** on the statement after updating.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.177/SWITQBCompanion_WindowsApp_2.0.0-beta.177.zip",
+  "sha256": "03dfbea54adeae9b63b67b86fc9885ed1e2779776fedbacfa72c72e9233bdb66",
+  "size": 2693624,
+  "sig": "AZ100xsoV4t8G6PONRCSeVm27xZKA8kte2aaNvts_Xo6lkMd_dFPbmUzfKK8lmiUNRgaMYx9RBAeQ7smcvbWCQ"
 }
