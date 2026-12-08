@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.179",
+  "version": "2.0.0-beta.180",
   "channel": "beta",
   "date": "2026-12-08",
-  "notes": "**Version 2.0.0-beta.179**\r\n\r\n**What changed**\r\n- The notes for versions 2.0.0-beta.144 to 2.0.0-beta.177 have been rewritten in plain language. Each one now says what was wrong (or what is new), what changed, and what you need to do.\r\n- You can read them under **What's new** in the account menu.\r\n- The short note that appears after an update now shows whole sentences, even for a version written without bullet points.\r\n\r\n**What to do**\r\nNothing.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.179/SWITQBCompanion_WindowsApp_2.0.0-beta.179.zip",
-  "sha256": "4df39bb2c1a2cfc32c0468ba2bcdde575fde96ff2e5fddb7edf35876c72e5158",
-  "size": 2697334,
-  "sig": "F-eHI_C-Q1nnB2c7bL7V2Rz3iDzVv6Sr5M-PcZu1NiMiIbNYrQXE4u4Uv45LakiDeDP04O1ZchPeMi7MgvoXDg"
+  "notes": "**Version 2.0.0-beta.180**\r\n\r\n**What was wrong**\r\nWhen you upload a bank statement whose dates overlap one already uploaded (for example, 1 to 7 December after 1 to 3 December), the app adds the new lines to the same statement. This is how daily and weekly reconciliations build up the month. However, the statement link on the comparison page still opened the first file you uploaded, not the latest one.\r\n\r\n**What changed**\r\n- The statement link now opens the latest file.\r\n- When a statement is made of several uploads, the page lists them all under **Statement files**, newest first. Each one shows when it was uploaded and how many new lines it added. Click any of them to open it.\r\n\r\n**What to do**\r\nNothing. Open the comparison, and the latest file is at the top.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.180/SWITQBCompanion_WindowsApp_2.0.0-beta.180.zip",
+  "sha256": "1ffd4b3b8937337019b7e054da0c21f6677ec2fe08e4cf8397420a6315275466",
+  "size": 2698877,
+  "sig": "EdkRuRvkLG7Y-W6A6w8QfZICrOUcVjuJw3s82wKB7pjqZehonT6ETCRAioOT4_R5yBtRHglkSBcyXWk4rNkiDw"
 }
