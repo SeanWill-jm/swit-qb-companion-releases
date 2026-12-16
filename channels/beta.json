@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.180",
+  "version": "2.0.0-beta.184",
   "channel": "beta",
-  "date": "2026-12-08",
-  "notes": "**Version 2.0.0-beta.180**\r\n\r\n**What was wrong**\r\nWhen you upload a bank statement whose dates overlap one already uploaded (for example, 1 to 7 December after 1 to 3 December), the app adds the new lines to the same statement. This is how daily and weekly reconciliations build up the month. However, the statement link on the comparison page still opened the first file you uploaded, not the latest one.\r\n\r\n**What changed**\r\n- The statement link now opens the latest file.\r\n- When a statement is made of several uploads, the page lists them all under **Statement files**, newest first. Each one shows when it was uploaded and how many new lines it added. Click any of them to open it.\r\n\r\n**What to do**\r\nNothing. Open the comparison, and the latest file is at the top.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.180/SWITQBCompanion_WindowsApp_2.0.0-beta.180.zip",
-  "sha256": "1ffd4b3b8937337019b7e054da0c21f6677ec2fe08e4cf8397420a6315275466",
-  "size": 2698877,
-  "sig": "EdkRuRvkLG7Y-W6A6w8QfZICrOUcVjuJw3s82wKB7pjqZehonT6ETCRAioOT4_R5yBtRHglkSBcyXWk4rNkiDw"
+  "date": "2026-12-16",
+  "notes": "**Version 2.0.0-beta.184**\r\n\r\n**What's new**\r\n\r\n- The **+** menu now has **Bill payment**. It opens a new payment for a vendor's QuickBooks bills.\r\n- The **Bill payments** list now has a **+ New bill payment** button. It opens the same page.\r\n- On that page, choose the vendor. Their open QuickBooks bills are shown straight away, so you do not need to press **Add from QuickBooks bills…** first.\r\n\r\n**What changed**\r\n\r\n- Tick the bills to pay, then fill in the payment date, method and bank account as usual. A bill can be paid in part by changing its amount.\r\n- The payment is saved as a payment voucher (PV-…), like any direct payment. It is listed under **Bill payments** and sent to QuickBooks as a Bill Payment.\r\n- Only Accounts, the Finance Manager and Admin see the new menu item and button.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update and use **+** then **Bill payment**, or **+ New bill payment** on the Bill payments list.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.184/SWITQBCompanion_WindowsApp_2.0.0-beta.184.zip",
+  "sha256": "d56bddf0667e4094d87b4a345674762a340de4adbeff791652d72d2500fbd4ff",
+  "size": 2710589,
+  "sig": "FzfbiWYaOtmPd30a6Jc_BI_Xp3ZjuIYLRy01J2jRTG-0nBrZXi0YCGKX0Ck3yjtIicjjqFp-4iqocN6AZi-GDA"
 }
