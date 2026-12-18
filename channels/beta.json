@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.185",
+  "version": "2.0.0-beta.186",
   "channel": "beta",
   "date": "2026-12-18",
-  "notes": "**Version 2.0.0-beta.185**\r\n\r\n**What was wrong**\r\n\r\n- On some NCB credit card statements, a payment to the card is printed without a minus sign. It shows as *CCCT* with the amount paid.\r\n- The app read those payments as charges. The statement's own totals then did not agree, and the import showed the checks in red.\r\n\r\n**What changed**\r\n\r\n- A *CCCT* or *PAYMENT* line on an NCB card statement is now read as a payment, when that makes the statement's totals agree.\r\n- If the totals still do not agree, the lines are left as printed, so nothing is changed by guesswork.\r\n- A statement PDF from online banking has text in it, so it is read from that text. Windows OCR is not needed for it.\r\n\r\n**What to do**\r\n\r\n- Install the update, then import the statement again under **Credit cards → Card statements**.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.185/SWITQBCompanion_WindowsApp_2.0.0-beta.185.zip",
-  "sha256": "cd1964a8807b5a4614dfc3fdad5b6d3cf8134022c7d085c592cd0eff671a9bcb",
-  "size": 2713808,
-  "sig": "fRweZ1324knRw1TT_IzHMTBFMJgHmaGpq3A8Yo68WvmqEAGKKPTaaC1fkb5PNmIgHr4eS6S0_suBn4sONwoUBw"
+  "notes": "**Version 2.0.0-beta.186**\r\n\r\n**What was wrong**\r\n\r\n- Before a card statement is imported, the app shows what it read. The **Previous balance** and **New balance** there were 100 times too big. For example, 164,274.46 showed as 16,427,446.00.\r\n- Only that first look was wrong. The checks, and the statement once imported, used the right figures.\r\n\r\n**What changed**\r\n\r\n- The balances on that screen are now shown in dollars and cents, as on the statement.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.186/SWITQBCompanion_WindowsApp_2.0.0-beta.186.zip",
+  "sha256": "0239276c8346ead8c5901dbaefd7197b9f8a59db7d9508572871bc31ea75f9ea",
+  "size": 2714284,
+  "sig": "pMBrYtZzHg5XImZDCsAyHPzsqGZ8SZh8C9Lt8CVaoQ_dTdt02OPCVR8179pCMMsQrm1XOwiZcNicpwj75o2GAA"
 }
