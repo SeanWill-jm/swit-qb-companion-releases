@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.184",
+  "version": "2.0.0-beta.185",
   "channel": "beta",
-  "date": "2026-12-16",
-  "notes": "**Version 2.0.0-beta.184**\r\n\r\n**What's new**\r\n\r\n- The **+** menu now has **Bill payment**. It opens a new payment for a vendor's QuickBooks bills.\r\n- The **Bill payments** list now has a **+ New bill payment** button. It opens the same page.\r\n- On that page, choose the vendor. Their open QuickBooks bills are shown straight away, so you do not need to press **Add from QuickBooks bills…** first.\r\n\r\n**What changed**\r\n\r\n- Tick the bills to pay, then fill in the payment date, method and bank account as usual. A bill can be paid in part by changing its amount.\r\n- The payment is saved as a payment voucher (PV-…), like any direct payment. It is listed under **Bill payments** and sent to QuickBooks as a Bill Payment.\r\n- Only Accounts, the Finance Manager and Admin see the new menu item and button.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update and use **+** then **Bill payment**, or **+ New bill payment** on the Bill payments list.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.184/SWITQBCompanion_WindowsApp_2.0.0-beta.184.zip",
-  "sha256": "d56bddf0667e4094d87b4a345674762a340de4adbeff791652d72d2500fbd4ff",
-  "size": 2710589,
-  "sig": "FzfbiWYaOtmPd30a6Jc_BI_Xp3ZjuIYLRy01J2jRTG-0nBrZXi0YCGKX0Ck3yjtIicjjqFp-4iqocN6AZi-GDA"
+  "date": "2026-12-18",
+  "notes": "**Version 2.0.0-beta.185**\r\n\r\n**What was wrong**\r\n\r\n- On some NCB credit card statements, a payment to the card is printed without a minus sign. It shows as *CCCT* with the amount paid.\r\n- The app read those payments as charges. The statement's own totals then did not agree, and the import showed the checks in red.\r\n\r\n**What changed**\r\n\r\n- A *CCCT* or *PAYMENT* line on an NCB card statement is now read as a payment, when that makes the statement's totals agree.\r\n- If the totals still do not agree, the lines are left as printed, so nothing is changed by guesswork.\r\n- A statement PDF from online banking has text in it, so it is read from that text. Windows OCR is not needed for it.\r\n\r\n**What to do**\r\n\r\n- Install the update, then import the statement again under **Credit cards → Card statements**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.185/SWITQBCompanion_WindowsApp_2.0.0-beta.185.zip",
+  "sha256": "cd1964a8807b5a4614dfc3fdad5b6d3cf8134022c7d085c592cd0eff671a9bcb",
+  "size": 2713808,
+  "sig": "fRweZ1324knRw1TT_IzHMTBFMJgHmaGpq3A8Yo68WvmqEAGKKPTaaC1fkb5PNmIgHr4eS6S0_suBn4sONwoUBw"
 }
