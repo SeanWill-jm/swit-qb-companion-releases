@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.192",
+  "version": "2.0.0-beta.195",
   "channel": "beta",
   "date": "2026-12-18",
-  "notes": "**Version 2.0.0-beta.192**\r\n\r\n**What's new**\r\n\r\n- A worker's page now has **Rate is**, beside the rate. Choose **Gross** (before deductions, as before) or **Net** (the take-home pay agreed, after deductions).\r\n- For a **Net** worker on Statutory Payroll, each pay run works out the gross pay needed. PAYE, NIS, NHT and Education Tax then come on top, so the worker takes home exactly what was agreed. For example, 9,000 a day for 10 days gives net pay of 90,000. The gross is about 104,580 at this year's rates.\r\n- The payslip shows the gross pay, the deductions and that net pay, as usual.\r\n\r\n**What changed**\r\n\r\n- On a pay run, a Net worker's Basic pay line is entered in take-home terms: the days × the take-home rate. Under the amount it shows *take-home; gross …*.\r\n- Other lines, such as a bonus, an allowance or a loan, are at their own amounts and taxed as usual. Overtime and unpaid leave are worked from the take-home rate.\r\n- On Basic Pay, where nothing is deducted, the gross is the take-home.\r\n- **Copy last pay run** keeps a Net worker's line as take-home.\r\n\r\n**What to do**\r\n\r\n- Install the update. Open the worker, set **Rate** to the take-home amount (e.g. 9,000, Per day), set **Rate is** to **Net**, and **Save**.\r\n- For a pay run already started, take the worker off it and add them again, so the line is made as take-home.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.192/SWITQBCompanion_WindowsApp_2.0.0-beta.192.zip",
-  "sha256": "a3fff23aa13cb451af2a91588672f63601a7b014438088aeaeb9e05e3d4e8a98",
-  "size": 2727334,
-  "sig": "OPAvjmCQ-0IhDSOtcHSucUFp0GXIkVs4hj-t6hv8Txs2aei7lneALQFDEDmgp6l7IhWugC79FQoHSwtn5zq7CQ"
+  "notes": "**Version 2.0.0-beta.195**\r\n\r\n**What's new**\r\n\r\n- **Payroll home** is now first in the Payroll menu. It shows the pay cycle as six steps round a ring, with arrows showing the order.\r\n- Click a step to see what you can do there:\r\n  1. **Workers**: add one worker, add several workers, view all workers, or import from Excel.\r\n  2. **Pay items and deductions**: pay items, statutory rates and QuickBooks accounts.\r\n  3. **Run payroll**: run a new pay run, carry on with a draft, or view pay runs.\r\n  4. **Payslips and paying**: print one payslip (choose the pay run and the worker), print all payslips for the last pay run, print them 4 to a page, or record payments.\r\n  5. **Reports**: payroll register, owed and paid, deductions and loans, lenders and leave.\r\n  6. **File and pay statutory**: S01, S02, statutory records and leavers (P45).\r\n- Beside the steps, **Where things stand** shows the last pay run and its period, drafts in progress, what is still owed to workers, the next scheduled pay, how many workers are active, how many need review, and when the S01 is due.\r\n- On a phone, the steps are shown as a list in order.\r\n\r\n**What changed**\r\n\r\n- The other Payroll menu items are still there, so nothing has moved.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update and open **Payroll → Payroll home**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.195/SWITQBCompanion_WindowsApp_2.0.0-beta.195.zip",
+  "sha256": "c163ee25ef2cad8fdbebfaa41faf0302ebef98a69bbbb8ccb878c729c7756748",
+  "size": 2738490,
+  "sig": "ZE5RyOFozUZD8uqO9Z0JVDzV8pa5kyuYgUyEoP456xYHR8iF5eIKsTslpvzeekwjnBNpUOL37AaWWbuZiz5vAQ"
 }
