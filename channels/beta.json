@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.190",
+  "version": "2.0.0-beta.192",
   "channel": "beta",
   "date": "2026-12-18",
-  "notes": "**Version 2.0.0-beta.190**\r\n\r\n**What changed**\r\n\r\n- The button on a pay run is now **4 to a page (PDF)**. It prints four payslips to a page instead of three, each in a quarter of the page, with a dashed line between them to cut along.\r\n- Each payslip still shows everything it did before: the worker's details, Earnings and Deductions with their totals, **NET PAY**, how it was paid, and *Received by* for cash workers.\r\n- If a payslip has more lines than fit, its list ends with *N more* and their total.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update, open a pay run and press **4 to a page (PDF)**.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.190/SWITQBCompanion_WindowsApp_2.0.0-beta.190.zip",
-  "sha256": "267e72b4465d5128f9f0b5c58aae1c51f6d9d8ea8d191545010d388bde66c4c8",
-  "size": 2721800,
-  "sig": "yzj1H6YWFG3GAl6Ma4AyiB21hsuH83IkORs0YDtx15EXLoobhsSn5F4B1e-T_i85-eD06sg9ApVbmshoZzFYDw"
+  "notes": "**Version 2.0.0-beta.192**\r\n\r\n**What's new**\r\n\r\n- A worker's page now has **Rate is**, beside the rate. Choose **Gross** (before deductions, as before) or **Net** (the take-home pay agreed, after deductions).\r\n- For a **Net** worker on Statutory Payroll, each pay run works out the gross pay needed. PAYE, NIS, NHT and Education Tax then come on top, so the worker takes home exactly what was agreed. For example, 9,000 a day for 10 days gives net pay of 90,000. The gross is about 104,580 at this year's rates.\r\n- The payslip shows the gross pay, the deductions and that net pay, as usual.\r\n\r\n**What changed**\r\n\r\n- On a pay run, a Net worker's Basic pay line is entered in take-home terms: the days × the take-home rate. Under the amount it shows *take-home; gross …*.\r\n- Other lines, such as a bonus, an allowance or a loan, are at their own amounts and taxed as usual. Overtime and unpaid leave are worked from the take-home rate.\r\n- On Basic Pay, where nothing is deducted, the gross is the take-home.\r\n- **Copy last pay run** keeps a Net worker's line as take-home.\r\n\r\n**What to do**\r\n\r\n- Install the update. Open the worker, set **Rate** to the take-home amount (e.g. 9,000, Per day), set **Rate is** to **Net**, and **Save**.\r\n- For a pay run already started, take the worker off it and add them again, so the line is made as take-home.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.192/SWITQBCompanion_WindowsApp_2.0.0-beta.192.zip",
+  "sha256": "a3fff23aa13cb451af2a91588672f63601a7b014438088aeaeb9e05e3d4e8a98",
+  "size": 2727334,
+  "sig": "OPAvjmCQ-0IhDSOtcHSucUFp0GXIkVs4hj-t6hv8Txs2aei7lneALQFDEDmgp6l7IhWugC79FQoHSwtn5zq7CQ"
 }
