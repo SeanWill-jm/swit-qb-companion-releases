@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.186",
+  "version": "2.0.0-beta.190",
   "channel": "beta",
   "date": "2026-12-18",
-  "notes": "**Version 2.0.0-beta.186**\r\n\r\n**What was wrong**\r\n\r\n- Before a card statement is imported, the app shows what it read. The **Previous balance** and **New balance** there were 100 times too big. For example, 164,274.46 showed as 16,427,446.00.\r\n- Only that first look was wrong. The checks, and the statement once imported, used the right figures.\r\n\r\n**What changed**\r\n\r\n- The balances on that screen are now shown in dollars and cents, as on the statement.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.186/SWITQBCompanion_WindowsApp_2.0.0-beta.186.zip",
-  "sha256": "0239276c8346ead8c5901dbaefd7197b9f8a59db7d9508572871bc31ea75f9ea",
-  "size": 2714284,
-  "sig": "pMBrYtZzHg5XImZDCsAyHPzsqGZ8SZh8C9Lt8CVaoQ_dTdt02OPCVR8179pCMMsQrm1XOwiZcNicpwj75o2GAA"
+  "notes": "**Version 2.0.0-beta.190**\r\n\r\n**What changed**\r\n\r\n- The button on a pay run is now **4 to a page (PDF)**. It prints four payslips to a page instead of three, each in a quarter of the page, with a dashed line between them to cut along.\r\n- Each payslip still shows everything it did before: the worker's details, Earnings and Deductions with their totals, **NET PAY**, how it was paid, and *Received by* for cash workers.\r\n- If a payslip has more lines than fit, its list ends with *N more* and their total.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update, open a pay run and press **4 to a page (PDF)**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.190/SWITQBCompanion_WindowsApp_2.0.0-beta.190.zip",
+  "sha256": "267e72b4465d5128f9f0b5c58aae1c51f6d9d8ea8d191545010d388bde66c4c8",
+  "size": 2721800,
+  "sig": "yzj1H6YWFG3GAl6Ma4AyiB21hsuH83IkORs0YDtx15EXLoobhsSn5F4B1e-T_i85-eD06sg9ApVbmshoZzFYDw"
 }
