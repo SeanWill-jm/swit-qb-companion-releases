@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.199",
+  "version": "2.0.0-beta.200",
   "channel": "beta",
   "date": "2026-12-24",
-  "notes": "**Version 2.0.0-beta.199**\r\n\r\n**What's new**\r\n\r\n- A draft pay run now has an **Add outstanding deductions** button.\r\n- It adds any deduction or allowance set up on a worker after the draft was made. For example, a staff loan entered after you started the pay run.\r\n- The new line is tied to the loan. When the pay run is finalised, the loan's balance goes down and it counts towards the number of deductions.\r\n- A message says what was added, or that there was nothing to add.\r\n\r\n**What changed**\r\n\r\n- The draft is saved before anything is added. Lines you typed, such as overtime or a bonus, stay as they are.\r\n- Pressing it again adds nothing more.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update. On a draft pay run, press **Add outstanding deductions** after setting up a new loan.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.199/SWITQBCompanion_WindowsApp_2.0.0-beta.199.zip",
-  "sha256": "a19e8bcba87fa5886ec4ac579ee762d88188e0499ca945f9b6b9e25451d74d44",
-  "size": 2757480,
-  "sig": "vsc4ziA5Q1jRsq1lRzsWGqe0eGDm6bhQYGwbP4eambD6LCCqnRC_t5kaeJu3GzDBolOlE8tuhfN0AFOf4t7BCA"
+  "notes": "**Version 2.0.0-beta.200**\r\n\r\n**What was wrong**\r\n\r\n- On the Settings page, the search bar that stays at the top covered part of the notifications list. Other menus opened from the top buttons could be covered the same way.\r\n- On the Pay advice payslip, a long deduction name was cut off, for example *Third-party loan – Se…*.\r\n\r\n**What changed**\r\n\r\n- The notifications list, the Sync panel, and the **+** and **Sync ▾** menus now open above everything on the page. Dialogs and messages still appear above them.\r\n- When you set up a deduction, there is a new box: **On the payslip**. It is a short description of up to 30 characters, and it fills itself in as you type who the deduction is payable to and the reference. For example, *Loan – Sean Williams* for a third-party loan payable to *Sean Williams (v)*. You can change it.\r\n- The payslip line and its *balance left* line use that description. If it is left empty, they show the deduction's name and who it is paid to, as before.\r\n- The amount column in the Deductions panel of the Pay advice and Detailed payslips is narrower, so descriptions have more room.\r\n\r\n**What to do**\r\n\r\n- Install the update.\r\n- For an existing deduction, open it on **Payroll → Employee deductions** or on the worker's page. Check the **On the payslip** text and **Save**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.200/SWITQBCompanion_WindowsApp_2.0.0-beta.200.zip",
+  "sha256": "b9311755db0d987298c25dada830456a9323fb98f42651d1f658bae653b1140b",
+  "size": 2759750,
+  "sig": "-1uaCRrfIsng6-iBOysc7DNZk49S3MFBRRvwYQrGBU5RYT2PlGJ1qI4FeusCYC-gu7RBfxiP63ML3GkxWnx5CQ"
 }
