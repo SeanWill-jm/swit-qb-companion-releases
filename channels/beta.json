@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.195",
+  "version": "2.0.0-beta.197",
   "channel": "beta",
-  "date": "2026-12-18",
-  "notes": "**Version 2.0.0-beta.195**\r\n\r\n**What's new**\r\n\r\n- **Payroll home** is now first in the Payroll menu. It shows the pay cycle as six steps round a ring, with arrows showing the order.\r\n- Click a step to see what you can do there:\r\n  1. **Workers**: add one worker, add several workers, view all workers, or import from Excel.\r\n  2. **Pay items and deductions**: pay items, statutory rates and QuickBooks accounts.\r\n  3. **Run payroll**: run a new pay run, carry on with a draft, or view pay runs.\r\n  4. **Payslips and paying**: print one payslip (choose the pay run and the worker), print all payslips for the last pay run, print them 4 to a page, or record payments.\r\n  5. **Reports**: payroll register, owed and paid, deductions and loans, lenders and leave.\r\n  6. **File and pay statutory**: S01, S02, statutory records and leavers (P45).\r\n- Beside the steps, **Where things stand** shows the last pay run and its period, drafts in progress, what is still owed to workers, the next scheduled pay, how many workers are active, how many need review, and when the S01 is due.\r\n- On a phone, the steps are shown as a list in order.\r\n\r\n**What changed**\r\n\r\n- The other Payroll menu items are still there, so nothing has moved.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update and open **Payroll → Payroll home**.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.195/SWITQBCompanion_WindowsApp_2.0.0-beta.195.zip",
-  "sha256": "c163ee25ef2cad8fdbebfaa41faf0302ebef98a69bbbb8ccb878c729c7756748",
-  "size": 2738490,
-  "sig": "ZE5RyOFozUZD8uqO9Z0JVDzV8pa5kyuYgUyEoP456xYHR8iF5eIKsTslpvzeekwjnBNpUOL37AaWWbuZiz5vAQ"
+  "date": "2026-12-24",
+  "notes": "**Version 2.0.0-beta.197**\r\n\r\n**What's new**\r\n\r\n- When you choose **Basic Pay** for a worker, NIS, NHT and Education Tax are now set to **No**, with the reason *Basic Pay*. Before, they were set to *Review required*, and the worker showed as needing review.\r\n- If you change the worker to **Statutory Payroll**, the three go back to **Yes** and the reason is cleared.\r\n- The same happens for workers added on **Add several workers**, imported from Excel, or changed in the app, unless the contributions are given.\r\n\r\n**What changed**\r\n\r\n- On **Payroll home**, clicking anywhere on a step now opens its menu. Before, you had to click the step's title or the small arrow.\r\n- A Basic Pay worker can still have any contribution set to Yes, for one that is paid outside the app and recorded under **Statutory records**, or set to Review required.\r\n\r\n**What to do**\r\n\r\n- Install the update.\r\n- Workers already on Basic Pay keep what they have now. To change one, open the worker, set the three to **No** with the reason, and **Save**. You can also switch the mode to Statutory Payroll and back to Basic Pay, then **Save**.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.197/SWITQBCompanion_WindowsApp_2.0.0-beta.197.zip",
+  "sha256": "b264578aa5887499eeec4606696179b58bf4b3d71726871c8a4bc9822682e201",
+  "size": 2747170,
+  "sig": "X0Uz1MW2s3kWqZYmohNkPCD_UomKjjb8at56HuXFu7E53DT31A4LEz6o753n8ow0qLm7oeXM0_O-NHVhxj2zDw"
 }
