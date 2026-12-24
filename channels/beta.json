@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.198",
+  "version": "2.0.0-beta.199",
   "channel": "beta",
   "date": "2026-12-24",
-  "notes": "**Version 2.0.0-beta.198**\r\n\r\n**What's new**\r\n\r\n- **Payroll → Employee deductions** is a new screen that lists every worker's loans and other deductions in one place.\r\n- For each deduction it shows the worker, the deduction, **Payable to** and the reference or loan no. It also shows the start and end dates, the amount each pay, the **No. of deductions** (for example *12 of 69*), the initial amount, the balance, **year to date**, **to date**, and whether it is running, completed or stopped.\r\n- It has a search, totals for what is shown, Columns and Export to Excel. Click a deduction to change it.\r\n- **+ New deduction** adds a deduction for **one worker**, **all active workers**, or **the workers you tick**. They are all added together, or none. If it does not suit a worker, that worker is named.\r\n- Every deduction can now say who it is **payable to** and its reference no., a staff loan included. It then shows on **Payroll reports → Lenders (to pay over)**, with how much each payee should get and the breakdown by worker.\r\n- A deduction now stops after its **number of deductions**. It also stops at its end date, or when its balance is paid off, whichever comes first.\r\n- When you enter the total and the amount each pay, the dialog shows how many deductions that takes and about when the last one will be.\r\n- **Pay items** now has a search, and filters for kind, taxed, recurring, *Paid over to a lender* and *Show inactive*.\r\n\r\n**What changed**\r\n\r\n- On a pay item, the **Multiplier** box now shows only for overtime (*Hours × the hourly rate × a multiplier*). It is how many times the hourly rate each hour is paid: 1.5 for time and a half, 2 for double time.\r\n- A worker's page now shows, for each deduction, how many have been taken and the year to date.\r\n\r\n**What to do**\r\n\r\n- Install the update.\r\n- Open **Payroll → Employee deductions**. For existing loans, click each one and enter the **No. of deductions** and **Payable to**.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.198/SWITQBCompanion_WindowsApp_2.0.0-beta.198.zip",
-  "sha256": "7532755d39fc622a15e77af6f0febbbdab7f37c216735955226513336e47552a",
-  "size": 2755899,
-  "sig": "SDXaPQY_MYwuruHdBsVl504H6RlLGaIEVep5hyinJ9Iy2lYvjUtg50d9P2Y_UN5AOqCiYvJuaGg67oNAYQT-CA"
+  "notes": "**Version 2.0.0-beta.199**\r\n\r\n**What's new**\r\n\r\n- A draft pay run now has an **Add outstanding deductions** button.\r\n- It adds any deduction or allowance set up on a worker after the draft was made. For example, a staff loan entered after you started the pay run.\r\n- The new line is tied to the loan. When the pay run is finalised, the loan's balance goes down and it counts towards the number of deductions.\r\n- A message says what was added, or that there was nothing to add.\r\n\r\n**What changed**\r\n\r\n- The draft is saved before anything is added. Lines you typed, such as overtime or a bonus, stay as they are.\r\n- Pressing it again adds nothing more.\r\n\r\n**What to do**\r\n\r\n- Nothing. Install the update. On a draft pay run, press **Add outstanding deductions** after setting up a new loan.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.199/SWITQBCompanion_WindowsApp_2.0.0-beta.199.zip",
+  "sha256": "a19e8bcba87fa5886ec4ac579ee762d88188e0499ca945f9b6b9e25451d74d44",
+  "size": 2757480,
+  "sig": "vsc4ziA5Q1jRsq1lRzsWGqe0eGDm6bhQYGwbP4eambD6LCCqnRC_t5kaeJu3GzDBolOlE8tuhfN0AFOf4t7BCA"
 }
