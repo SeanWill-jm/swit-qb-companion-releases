@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.200",
+  "version": "2.0.0-beta.201",
   "channel": "beta",
-  "date": "2026-12-24",
-  "notes": "**Version 2.0.0-beta.200**\r\n\r\n**What was wrong**\r\n\r\n- On the Settings page, the search bar that stays at the top covered part of the notifications list. Other menus opened from the top buttons could be covered the same way.\r\n- On the Pay advice payslip, a long deduction name was cut off, for example *Third-party loan – Se…*.\r\n\r\n**What changed**\r\n\r\n- The notifications list, the Sync panel, and the **+** and **Sync ▾** menus now open above everything on the page. Dialogs and messages still appear above them.\r\n- When you set up a deduction, there is a new box: **On the payslip**. It is a short description of up to 30 characters, and it fills itself in as you type who the deduction is payable to and the reference. For example, *Loan – Sean Williams* for a third-party loan payable to *Sean Williams (v)*. You can change it.\r\n- The payslip line and its *balance left* line use that description. If it is left empty, they show the deduction's name and who it is paid to, as before.\r\n- The amount column in the Deductions panel of the Pay advice and Detailed payslips is narrower, so descriptions have more room.\r\n\r\n**What to do**\r\n\r\n- Install the update.\r\n- For an existing deduction, open it on **Payroll → Employee deductions** or on the worker's page. Check the **On the payslip** text and **Save**.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.200/SWITQBCompanion_WindowsApp_2.0.0-beta.200.zip",
-  "sha256": "b9311755db0d987298c25dada830456a9323fb98f42651d1f658bae653b1140b",
-  "size": 2759750,
-  "sig": "-1uaCRrfIsng6-iBOysc7DNZk49S3MFBRRvwYQrGBU5RYT2PlGJ1qI4FeusCYC-gu7RBfxiP63ML3GkxWnx5CQ"
+  "date": "2026-12-28",
+  "notes": "**Version 2.0.0-beta.201**\r\n\r\nWhat's new\r\n- Funds in transit: the Treasurer's report can list what is in Undeposited Funds at the end of the period, with Total Funds in Transit and Bank Balances plus Funds in Transit.\r\n- Outstanding cheques: each bank account can list the cheques and payments written by the end of the period and not yet cleared in QuickBooks, with Total Outstanding and Ending Balance plus Outstanding.\r\n- Choose which bank accounts appear on the report.\r\n\r\nWhat to do\r\n- Reports → Treasurer's report → Generate, then tick Funds in transit and Outstanding cheques on the Show bar.\r\n- Cleared status is taken from QuickBooks when the report is read.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.201/SWITQBCompanion_WindowsApp_2.0.0-beta.201.zip",
+  "sha256": "ee8b805f6d9c7ae114d42278b7c7c0fe653d64662654356c531ac08b5b7a8856",
+  "size": 2768482,
+  "sig": "jDWVTBQG5TAT9twczsT9PjVEPC5KwElot2kwRgT-Dbc6tLm5JOGWF2j6qYePbL3wcHp_-pQR8_jSgVz1JxJvCQ"
 }
