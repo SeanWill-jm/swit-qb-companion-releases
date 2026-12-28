@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.203",
+  "version": "2.0.0-beta.205",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.203**\r\n\r\nWhat changed\r\n- Funds in transit: a new choice on the Show bar, \"Everything not yet deposited\" or \"Only received in this period\". With the second, older items still in Undeposited Funds are left off, and the report says how many and their total.\r\n\r\nWhat to do\r\n- Tick Funds in transit and choose \"Only received in this period\".",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.203/SWITQBCompanion_WindowsApp_2.0.0-beta.203.zip",
-  "sha256": "c644b7e83595602b9f0f71c01cfd2bb701580b6e3fa1584371310889f8193b21",
-  "size": 2771291,
-  "sig": "HT8xIfeTM5jgRcSwIqXVAC4t2u8tc-Z-MnV_SnitrOxeh-DUHbJFwrOMICd2WjIKhy9zsdwh0gyo7JGkfGmUCg"
+  "notes": "**Version 2.0.0-beta.205**\r\n\r\nWhat changed\r\n- Outstanding cheques: choose All not yet cleared, This period only, This period and 1, 2, 3, 6 or 12 months back, or Only from before this period. Total Outstanding follows the choice. Ending Balance plus Outstanding is shown only with All not yet cleared.\r\n\r\nWhat to do\r\n- Tick Outstanding cheques on the Show bar and choose how far back to go.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.205/SWITQBCompanion_WindowsApp_2.0.0-beta.205.zip",
+  "sha256": "adbf7ea5da90cb50cf19995fa183cfb705d828f95e6e0087650570dc7313e776",
+  "size": 2773075,
+  "sig": "SW5TIOF2_BxY1bz8c3yie0yuUvdUW0ndjha-o0Pxmf3yDskv0CLVjDnItaPHbyAG1skp4sOA1x6fGIpamCx4AQ"
 }
