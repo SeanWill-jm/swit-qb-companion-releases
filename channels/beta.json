@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.208",
+  "version": "2.0.0-beta.210",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.208**\r\n\r\nWhat changed\r\n- Review the transactions: new column \"In the bank?\" to mark money in as In transit or money out as Unpresented, for the period. Marked items come out of the inflows/outflows (the ending balance becomes the bank's, with QuickBooks' balance shown beside it) and are listed under Funds in transit (Deposits not yet in the bank) or the outstanding cheques. Unmark takes it back.\r\n- Database schema 73.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.208/SWITQBCompanion_WindowsApp_2.0.0-beta.208.zip",
-  "sha256": "abd0b39ad31f31514e570f0e12c288ac30b3a28ee78d41e654eeb37b9ae5f883",
-  "size": 2780147,
-  "sig": "D85FCQ-2UXO9jlxW-0uD9cVA2j69exlXnAcrtYo15975SliESFfU1P0-Z-sGvJtNrbq-NuoB6IFdRMBbyF-6AA"
+  "notes": "**Version 2.0.0-beta.210**\r\n\r\nWhat changed\r\n- New \"Category summary\" tick on the Show bar: Summary by category after the bank accounts, with the income and expenses of all the bank accounts shown, one line per report category, Total Income, Total Expenses and Income less Expenses. On screen, in Excel and in the PDF.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.210/SWITQBCompanion_WindowsApp_2.0.0-beta.210.zip",
+  "sha256": "114a5df0936ad37346e2997e083325d623463553762ea553647eedc027cbed06",
+  "size": 2783567,
+  "sig": "RNsBLDGHQGLYmMUtqMPDULmHYYa_np8iuce7025SgzXQ55zBoN_gQF-jN5c_gbA-hrsmNFuOMzQI4SSTqE4hAQ"
 }
