@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.201",
+  "version": "2.0.0-beta.202",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.201**\r\n\r\nWhat's new\r\n- Funds in transit: the Treasurer's report can list what is in Undeposited Funds at the end of the period, with Total Funds in Transit and Bank Balances plus Funds in Transit.\r\n- Outstanding cheques: each bank account can list the cheques and payments written by the end of the period and not yet cleared in QuickBooks, with Total Outstanding and Ending Balance plus Outstanding.\r\n- Choose which bank accounts appear on the report.\r\n\r\nWhat to do\r\n- Reports → Treasurer's report → Generate, then tick Funds in transit and Outstanding cheques on the Show bar.\r\n- Cleared status is taken from QuickBooks when the report is read.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.201/SWITQBCompanion_WindowsApp_2.0.0-beta.201.zip",
-  "sha256": "ee8b805f6d9c7ae114d42278b7c7c0fe653d64662654356c531ac08b5b7a8856",
-  "size": 2768482,
-  "sig": "jDWVTBQG5TAT9twczsT9PjVEPC5KwElot2kwRgT-Dbc6tLm5JOGWF2j6qYePbL3wcHp_-pQR8_jSgVz1JxJvCQ"
+  "notes": "**Version 2.0.0-beta.202**\r\n\r\nWhat changed\r\n- Treasurer's report setup: + Add a cash or other account… adds a money account kept in QuickBooks as Other Current Asset (e.g. Cash on Hand, Petty Cash). It is reported like a bank account and has its own tick on the Show bar.\r\n\r\nWhat to do\r\n- Reports → Treasurer's report setup → add the cash account → Save, then generate the report again.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.202/SWITQBCompanion_WindowsApp_2.0.0-beta.202.zip",
+  "sha256": "035fb1737b285f8b2fed65b2a7a781f5fcb48eef55010a57b5eab22ac5f54e70",
+  "size": 2769906,
+  "sig": "9nJc5HQdcItERNwIwgRZRVW3AF9kbC15hVyN3kO0jbYbX8l08wA9NU8dE-7zt5LYOvqp1mfC1nvBH-vyS5zvCA"
 }
