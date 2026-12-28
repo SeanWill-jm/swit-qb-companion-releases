@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.205",
+  "version": "2.0.0-beta.207",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.205**\r\n\r\nWhat changed\r\n- Outstanding cheques: choose All not yet cleared, This period only, This period and 1, 2, 3, 6 or 12 months back, or Only from before this period. Total Outstanding follows the choice. Ending Balance plus Outstanding is shown only with All not yet cleared.\r\n\r\nWhat to do\r\n- Tick Outstanding cheques on the Show bar and choose how far back to go.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.205/SWITQBCompanion_WindowsApp_2.0.0-beta.205.zip",
-  "sha256": "adbf7ea5da90cb50cf19995fa183cfb705d828f95e6e0087650570dc7313e776",
-  "size": 2773075,
-  "sig": "SW5TIOF2_BxY1bz8c3yie0yuUvdUW0ndjha-o0Pxmf3yDskv0CLVjDnItaPHbyAG1skp4sOA1x6fGIpamCx4AQ"
+  "notes": "**Version 2.0.0-beta.207**\r\n\r\nWhat changed\r\n- Funds in transit with \"Only received in this period\" no longer shows the Bank Balances plus Funds in Transit line. The section ends with Total Funds in Transit, the period's items only.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.207/SWITQBCompanion_WindowsApp_2.0.0-beta.207.zip",
+  "sha256": "092575a0b86463c55faad75ef120508bcd5c52895daf15afc4315099f643b5cb",
+  "size": 2776220,
+  "sig": "T8s80cYIZtpU_-XIDHsviYeLNUscdsawajsgkekCxKibKCXxiddFgxPOh1QoadafnD4VhMSrkJVGWAF9jj54AQ"
 }
