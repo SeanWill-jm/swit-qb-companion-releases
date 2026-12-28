@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.202",
+  "version": "2.0.0-beta.203",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.202**\r\n\r\nWhat changed\r\n- Treasurer's report setup: + Add a cash or other account… adds a money account kept in QuickBooks as Other Current Asset (e.g. Cash on Hand, Petty Cash). It is reported like a bank account and has its own tick on the Show bar.\r\n\r\nWhat to do\r\n- Reports → Treasurer's report setup → add the cash account → Save, then generate the report again.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.202/SWITQBCompanion_WindowsApp_2.0.0-beta.202.zip",
-  "sha256": "035fb1737b285f8b2fed65b2a7a781f5fcb48eef55010a57b5eab22ac5f54e70",
-  "size": 2769906,
-  "sig": "9nJc5HQdcItERNwIwgRZRVW3AF9kbC15hVyN3kO0jbYbX8l08wA9NU8dE-7zt5LYOvqp1mfC1nvBH-vyS5zvCA"
+  "notes": "**Version 2.0.0-beta.203**\r\n\r\nWhat changed\r\n- Funds in transit: a new choice on the Show bar, \"Everything not yet deposited\" or \"Only received in this period\". With the second, older items still in Undeposited Funds are left off, and the report says how many and their total.\r\n\r\nWhat to do\r\n- Tick Funds in transit and choose \"Only received in this period\".",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.203/SWITQBCompanion_WindowsApp_2.0.0-beta.203.zip",
+  "sha256": "c644b7e83595602b9f0f71c01cfd2bb701580b6e3fa1584371310889f8193b21",
+  "size": 2771291,
+  "sig": "HT8xIfeTM5jgRcSwIqXVAC4t2u8tc-Z-MnV_SnitrOxeh-DUHbJFwrOMICd2WjIKhy9zsdwh0gyo7JGkfGmUCg"
 }
