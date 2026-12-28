@@ -1,12 +1,12 @@
 {
   "v": 1,
   "product": "SWIT QB Companion",
-  "version": "2.0.0-beta.207",
+  "version": "2.0.0-beta.208",
   "channel": "beta",
   "date": "2026-12-28",
-  "notes": "**Version 2.0.0-beta.207**\r\n\r\nWhat changed\r\n- Funds in transit with \"Only received in this period\" no longer shows the Bank Balances plus Funds in Transit line. The section ends with Total Funds in Transit, the period's items only.",
-  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.207/SWITQBCompanion_WindowsApp_2.0.0-beta.207.zip",
-  "sha256": "092575a0b86463c55faad75ef120508bcd5c52895daf15afc4315099f643b5cb",
-  "size": 2776220,
-  "sig": "T8s80cYIZtpU_-XIDHsviYeLNUscdsawajsgkekCxKibKCXxiddFgxPOh1QoadafnD4VhMSrkJVGWAF9jj54AQ"
+  "notes": "**Version 2.0.0-beta.208**\r\n\r\nWhat changed\r\n- Review the transactions: new column \"In the bank?\" to mark money in as In transit or money out as Unpresented, for the period. Marked items come out of the inflows/outflows (the ending balance becomes the bank's, with QuickBooks' balance shown beside it) and are listed under Funds in transit (Deposits not yet in the bank) or the outstanding cheques. Unmark takes it back.\r\n- Database schema 73.",
+  "url": "https://github.com/SeanWill-jm/swit-qb-companion-releases/releases/download/v2.0.0-beta.208/SWITQBCompanion_WindowsApp_2.0.0-beta.208.zip",
+  "sha256": "abd0b39ad31f31514e570f0e12c288ac30b3a28ee78d41e654eeb37b9ae5f883",
+  "size": 2780147,
+  "sig": "D85FCQ-2UXO9jlxW-0uD9cVA2j69exlXnAcrtYo15975SliESFfU1P0-Z-sGvJtNrbq-NuoB6IFdRMBbyF-6AA"
 }
